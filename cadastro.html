@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro - Matiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+  <h2>Criar Conta</h2>
+
+  <form id="cadastroForm">
+
+    <label>Nome</label>
+    <input type="text" id="cadNome" required>
+
+    <label>Telefone</label>
+    <input type="text" id="cadTel" required>
+
+    <label>Email</label>
+    <input type="email" id="cadEmail" required>
+
+    <label>Senha</label>
+    <input type="password" id="cadSenha" required>
+
+    <label>Foto de Perfil</label>
+    <input type="file" id="cadFoto" accept="image/*">
+
+    <button type="submit" class="btn">Cadastrar</button>
+  </form>
+
+  <p>Já tem conta? <a href="login.html">Entrar</a></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
